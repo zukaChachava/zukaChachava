@@ -11,9 +11,9 @@
 
 ### `> whoami`
 
-**Software Engineer** · Low-level systems enthusiast · Fintech & iGaming veteran
+**Software Engineer** · AI agents & agentic workflows · Banking & iGaming background
 
-*Bridging the gap between high-level product logic and bare-metal performance*
+*Making agentic systems dependable enough for production, not just impressive in a demo*
 
 <br/>
 
@@ -28,6 +28,25 @@
 
 <div align="center">
 
+### `> cat ./about.md`
+
+</div>
+
+I'm a versatile software engineer who adapts quickly and delivers across a wide range of technical environments. My experience spans **backend and frontend** development on a strong **C#** foundation, building reliable, high-impact software in demanding domains such as banking and gambling.
+
+More recently I've been working with **AI agents and agentic workflows**: systems where LLMs plan, call tools, and carry out multi-step tasks on their own. My hands-on work includes:
+
+- 🛠️ Building custom agents in code
+- 🧠 Integrating both local and hosted language models
+- 🔀 Orchestrating tool use and workflows
+- 🔌 Connecting agents to real backend services
+
+I combine solid engineering fundamentals with a fast-growing AI skill set, and contribute well to projects ranging from core business systems to intelligent automation.
+
+---
+
+<div align="center">
+
 ### `> system.profile`
 
 </div>
@@ -35,9 +54,10 @@
 ```yaml
 name:       Zuka Chachava
 role:       Software Engineer
-focus:      [ Backend Systems, Low-Level Programming, Concurrency Primitives ]
+focus:      [ AI Agents, Agentic Workflows, Backend & Frontend Development ]
 domains:    [ Banking, iGaming, Booking, AI ]
-languages:  [ C#, Zig, TypeScript]
+languages:  [ C#, TypeScript, Zig ]
+interests:  [ Autonomous Agents, Tool-Using LLMs, Local Models, Production-Ready Agentic Systems ]
 ```
 
 ---
@@ -45,6 +65,13 @@ languages:  [ C#, Zig, TypeScript]
 <div align="center">
 
 ### `> ls ./tech-stack`
+
+**[ AI & Agents ]**
+
+![AI Agents](https://img.shields.io/badge/AI_Agents-6E40C9?style=for-the-badge)
+![Agentic Workflows](https://img.shields.io/badge/Agentic_Workflows-8250DF?style=for-the-badge)
+![Tool Orchestration](https://img.shields.io/badge/Tool_Orchestration-9A6700?style=for-the-badge)
+![Local & Hosted LLMs](https://img.shields.io/badge/Local_%26_Hosted_LLMs-1F6FEB?style=for-the-badge)
 
 **[ Backend ]**
 
@@ -81,11 +108,11 @@ languages:  [ C#, Zig, TypeScript]
 <table align="center">
   <tr>
     <td width="50%">
-      <h3>⚡ ManualTaskCompletion</h3>
-      <p>Thread-safe, I/O-aware async primitive for <strong>Zig</strong> — lets one part of your program asynchronously wait for a value produced by another, with zero overhead.</p>
-      <img src="https://img.shields.io/badge/Zig-F7A41D?style=flat-square&logo=zig&logoColor=black" />
+      <h3>🤖 Suggesto</h3>
+      <p>AI-powered report generator that predicts potential customers based on their taste profiles. Built with <strong>C#</strong> & .NET.</p>
+      <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white" />
       <br/><br/>
-      <a href="https://github.com/zukaChachava/ManualTaskCompletion">
+      <a href="https://github.com/zukaChachava/Suggesto">
         <img src="https://img.shields.io/badge/→_View_Repo-181717?style=flat-square&logo=github&logoColor=white" />
       </a>
     </td>
@@ -111,11 +138,11 @@ languages:  [ C#, Zig, TypeScript]
       </a>
     </td>
     <td width="50%">
-      <h3>🤖 Suggesto</h3>
-      <p>AI-powered report generator that predicts potential customers based on their taste profiles. Built with <strong>C#</strong> & .NET.</p>
-      <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white" />
+      <h3>⚡ ManualTaskCompletion</h3>
+      <p>Thread-safe, I/O-aware async primitive for <strong>Zig</strong> — lets one part of your program asynchronously wait for a value produced by another, with zero overhead.</p>
+      <img src="https://img.shields.io/badge/Zig-F7A41D?style=flat-square&logo=zig&logoColor=black" />
       <br/><br/>
-      <a href="https://github.com/zukaChachava/Suggesto">
+      <a href="https://github.com/zukaChachava/ManualTaskCompletion">
         <img src="https://img.shields.io/badge/→_View_Repo-181717?style=flat-square&logo=github&logoColor=white" />
       </a>
     </td>
